@@ -2,9 +2,6 @@
 #include <stdbool.h>
 #include <stdlib.h>
 
-//main structure of the program is two linked lists (?) are there more efficient ways to do this? look into
-//dynamic arrays. but the stack is a list containing expressions, while the heap is a list containing strings.
-
 enum type {NUMBER, ATOM, STRING, PRIM, CONS, CLOSURE, NIL};
 
 struct expr {
