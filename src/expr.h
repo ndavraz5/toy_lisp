@@ -2,6 +2,7 @@
 #include <stdbool.h>
 #include <stdlib.h>
 
+//test
 enum type {NUMBER, ATOM, STRING, PRIM, CONS, CLOSURE, NIL};
 
 struct expr {
